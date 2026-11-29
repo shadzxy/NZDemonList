@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free Copy",
     "records": [
+        {
+            "user": "Sx472",
+            "link": "https://youtu.be/zHO_C7xhd8s",
+            "percent": 100,
+            "hz": 60
+        }
     ]
 }
