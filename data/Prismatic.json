@@ -43,6 +43,12 @@
             "link": "https://youtu.be/qmE336hA8ho",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "TheFireInside",
+            "link": "https://www.youtube.com/watch?v=SyIaEJPIXYQ",
+            "percent": 100,
+            "hz": 1500
         }
     ]
 }
