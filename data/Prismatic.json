@@ -49,6 +49,12 @@
             "link": "https://www.youtube.com/watch?v=SyIaEJPIXYQ",
             "percent": 100,
             "hz": 1500
+        },
+        {
+            "user": "kelix",
+            "link": "https://www.youtube.com/watch?v=XJYP1ySxOCU",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
