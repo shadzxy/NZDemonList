@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=2ZfkBphSVJg",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Maps",
+            "link": "https://youtu.be/yNRAd41K7xs?si=Q9jIlBQW6rsyUyTO",
+            "percent": 100,
+            "hz": 288
         }
     ]
 }
