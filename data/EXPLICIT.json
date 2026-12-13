@@ -31,6 +31,12 @@
             "link": "https://www.youtube.com/watch?v=_67Bm5ibfqg",
             "percent": 100,
             "hz": 480
+        },
+        {
+            "user": "Matty",
+            "link": "https://youtu.be/j1PO8TO2yk4?si=QdVo0kYBxmcS8h7Q",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
