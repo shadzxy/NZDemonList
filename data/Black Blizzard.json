@@ -103,6 +103,12 @@
             "link": "https://www.youtube.com/watch?v=Mlt_r9OGPYY",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "Norficade",
+            "link": "https://youtu.be/U28nBIcpuYs",
+            "percent": 100,
+            "hz": 165
         }
     ]
 }
