@@ -43,6 +43,24 @@
             "link": "https://www.youtube.com/watch?v=eyjaTsU0mN8",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "Jenius",
+            "link": "https://youtu.be/tx2duiakffg",
+            "percent": 100,
+            "hz": 60
+        },
+        {
+            "user": "WAV3",
+            "link": "https://www.youtube.com/watch?v=j62NMcKSlkA",
+            "percent": 100,
+            "hz": 144
+        },
+        {
+            "user": "Shira",
+            "link": "https://www.youtube.com/watch?v=76IRqpaJ5Oo",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
