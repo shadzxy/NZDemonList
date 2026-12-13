@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=cZgDG1vWdlU",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "derpbrine",
+            "link": "https://youtu.be/MkXXFaBdh-Q?si=C3eOf8YYo2EBoSAJ",
+            "percent": 100,
+            "hz": 360
         }
     ]
 }
