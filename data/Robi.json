@@ -43,6 +43,12 @@
             "link": "https://www.youtube.com/watch?v=EibG0JsRqPs",
             "percent": 100,
             "hz": 360
+        },
+        {
+            "user": "Treejay",
+            "link": "https://youtu.be/RNTXnfU5Zrk",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
