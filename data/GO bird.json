@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free Copy",
     "records": [
+         {
+            "user": "Jenius",
+            "link": "https://youtu.be/Jp9RZMfAN0o?si=5D9wKocf-8S68Yxv",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
