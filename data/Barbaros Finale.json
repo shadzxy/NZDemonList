@@ -31,6 +31,12 @@
             "link": "https://www.youtube.com/watch?v=Y0IeW8tlcAk",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Shira",
+            "link": "https://youtu.be/YPj1DAvZwQ0",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
