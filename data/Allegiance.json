@@ -139,6 +139,12 @@
             "link": "https://www.youtube.com/watch?v=cwvma13M8tE",
             "percent": 100,
             "hz": 240
+        },
+        {
+            "user": "Treejay",
+            "link": "https://youtu.be/ZSyv7KtrnjE?si=ZhsoBG9tpnPkH2wV",
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
