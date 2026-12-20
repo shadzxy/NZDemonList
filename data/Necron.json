@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free Copy",
     "records": [
+        {
+            "user": "Dezstro",
+            "link": "https://www.youtube.com/watch?v=I9oBW4pk0BI",
+            "percent": 100,
+            "hz": 480
+        }
     ]
 }
