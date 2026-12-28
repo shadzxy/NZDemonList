@@ -1,0 +1,18 @@
+{
+    "id": 120255728,
+    "name": "Sevvend Clubstep",
+    "author": "cherryteam",
+    "creators": ["cherryteam"],
+    "verifier": "zLevii",
+    "verification": "https://www.youtube.com/watch?v=TiVqWCgW8wE",
+    "percentToQualify": 100,
+    "password": "Free Copy",
+    "records": [
+         {
+            "user": "TheFireInside",
+            "link": "https://www.youtube.com/watch?v=THEQPM5RIu0",
+            "percent": 100,
+            "hz": 1500
+        }
+    ]
+}
