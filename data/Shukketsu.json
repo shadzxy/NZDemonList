@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free Copy",
     "records": [
+         {
+            "user": "Blanketman42",
+            "link": "https://youtu.be/WcBbNdTnrwE?si=rPPKp5hNxXBClYNk",
+            "percent": 100,
+            "hz": 360
+        }
     ]
 }
