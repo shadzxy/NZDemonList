@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=xMWkxVadIMU",
             "percent": 100,
             "hz": 1500
+        },
+        {
+            "user": "Ganai",
+            "link": "https://www.youtube.com/watch?v=t6PuuKM5-10",
+            "percent": 100,
+            "hz": 144
         }
     ]
 }
