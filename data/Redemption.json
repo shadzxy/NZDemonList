@@ -8,5 +8,11 @@
     "percentToQualify": 100,
     "password": "Free Copy",
     "records": [
+        {
+            "user": "zTenKeyLess",
+            "link": "https://www.youtube.com/watch?v=x8LBK0yVoUE",
+            "percent": 100,
+            "hz": 540
+        }
     ]
 }
